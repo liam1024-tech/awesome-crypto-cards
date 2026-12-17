@@ -353,7 +353,7 @@
 "clapp-card","Clapp Crypto Card","required","需要 KYC","regional","地区受限 · 资格需核实","5","2026-12-01","https://ucard.observer/cards/clapp-card/"
 "deel-card","Deel Card (DLUSD)","required","需要 KYC","regional","地区受限 · 资格需核实","5","2026-12-06","https://ucard.observer/cards/deel-card/"
 "el-dorado-card","El Dorado Card","required","需要 KYC","regional","地区受限 · 资格需核实","5","2026-12-06","https://ucard.observer/cards/el-dorado-card/"
-"bisupay-card","BisuPay U Card","required","需要 KYC","regional","地区受限 · 资格需核实","6","2026-11-26","https://ucard.observer/cards/bisupay-card/"
+"bisupay-card","BisuPay U Card","required","需要 KYC","regional","地区受限 · 资格需核实","7","2026-12-17","https://ucard.observer/cards/bisupay-card/"
 "odix-card","Odix Card (Odix Pay)","required","需要 KYC","regional","地区受限 · 资格需核实","6","2026-12-06","https://ucard.observer/cards/odix-card/"
 "usdc-simplecard","USDC Simplecard","required","需要 KYC","regional","地区受限 · 资格需核实","8","2026-12-09","https://ucard.observer/cards/usdc-simplecard/"
 "webitpay-card","WebitPay Card","required","需要 KYC","regional","地区受限 · 资格需核实","7","2026-12-15","https://ucard.observer/cards/webitpay-card/"
